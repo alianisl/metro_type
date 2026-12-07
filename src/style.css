@@ -179,7 +179,7 @@ body {
     list-style: none;
     margin: 0 0 8px;
     padding: 0;
-    max-height: 125px;
+    /* max-height: 125px; */
     overflow-y: auto;
     background: rgba(255, 255, 255, 0.95);
     scrollbar-width: thin;
@@ -347,7 +347,7 @@ body {
     background: rgba(255, 255, 255, 0.94);
     box-shadow: 0 1px 6px rgba(0, 0, 0, 0.18);
     color: #222;
-    font-size: 13px;
+    font-size: 16px; /* changed from 13px to 16px */
     line-height: 1.5;
     white-space: pre-line;
     pointer-events: none;
