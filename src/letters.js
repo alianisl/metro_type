@@ -743,8 +743,24 @@ export const LETTERS = {
                 [null, "5", "Q", "Q", "FS"],
             ]
         },
-        // B
-        // C
+        B: {
+            bearing: 32.7, 
+            strokes: [
+                ["Court Sq-23 St", "Grand Central-42 St", "59 St #2", "Lexington Av/53 St", "Court Sq-23 St", "Queens Plaza", "Lexington Av/59 St"],
+            ],
+            lines: [
+                [null, "7X", "6X", "6X", "FX", "FX", "R"],
+            ]
+        },
+        C: {
+            bearing: 32.7, 
+            strokes: [
+                ["Clinton-Washington Avs", "Hoyt-Schermerhorn Sts", "Bergen St", "Smith-9 Sts", "4 Av-9 St", "7 Av #3"],
+            ],
+            lines: [
+                [null, "C", "G", "G", "G", "G"],
+            ]
+        },
         // D
         // E
         // F
